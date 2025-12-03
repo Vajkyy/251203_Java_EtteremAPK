@@ -15,5 +15,15 @@ public class AsztalModel {
         return nev;
     }
     
+    public void addEtel(EtelModel etel){
+       etelek.add(etel);            
+    }
     
+    public int getOsszeg(){
+        int osszeg = 0;
+        for (EtelModel e : etelek){
+            osszeg += e.getAr();
+        }
+        return osszeg;
+    }
 }
